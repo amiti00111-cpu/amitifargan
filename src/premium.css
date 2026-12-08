@@ -568,3 +568,18 @@ body {background:#f8faff;color:#0b192c;}
  .hero-media>img {object-position:50% 38%;}
  .hero-overlay {background:linear-gradient(0deg,#07111f 0%,#07111f33 7%,transparent 15%);}
 }
+
+/* Blend the portrait behind the raised mobile headline and its direct CTA. */
+.hero .hero-button {margin-top:18px;}
+.hero .hero-description {margin-top:14px;}
+.hero-overlay {background:linear-gradient(270deg,#07111f 0%,#07111f99 16%,#07111f26 45%),linear-gradient(0deg,#07111f99,transparent 50%);}
+@media(max-width:767px){
+ .hero {display:grid;grid-template-columns:minmax(0,1fr);}
+ .hero-media,.hero-photo .hero-media {position:absolute;inset:0 0 auto;order:0;aspect-ratio:auto;height:clamp(440px,112vw,560px);max-height:none;z-index:0;}
+ .hero-media>img {object-position:50% 38%;}
+ .hero-overlay {background:linear-gradient(180deg,#07111f0d 0%,#07111f26 30%,#07111fc9 58%,#07111f 94%),linear-gradient(90deg,#07111f40,transparent 50%,#07111f40);}
+ .hero-copy {grid-column:1;grid-row:1;position:relative;z-index:2;padding:clamp(220px,58vw,330px) 20px 25px;}
+ .hero h1,.hero-subtitle {text-shadow:0 2px 16px #0009;}
+ .hero .hero-button {width:100%;margin-top:18px;}
+}
+

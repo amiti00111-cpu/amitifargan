@@ -11,11 +11,10 @@ export function HeroSection() {
     : e(hero.title);
   return `<section class="hero container ${hero.image?.src ? 'hero-photo' : ''}" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <span class="hero-kicker">ליווי אישי • אימון ותזונה</span>
       <h1 id="hero-title">${title}</h1>
       <p class="hero-subtitle">${e(hero.subtitle)}</p>
-      <p class="hero-description">${e(hero.description)}</p>
       <a class="button hero-button" href="${e(contactHref())}">${e(hero.cta)}${icon()}</a>
+      <p class="hero-description">${e(hero.description)}</p>
       <p class="signature-contact-note">שיחה אישית בוואטסאפ · ללא התחייבות להצטרף</p>
       <a class="hero-secondary" href="#results">לצפייה בתוצאות לפני ואחרי ${icon()}</a>
     </div>
@@ -25,3 +24,4 @@ export function HeroSection() {
     </div>
   </section><div class="signature-proof-wrap"><div class="premium-proof" aria-label="על הליווי">${content.benefits.proofPoints.map(item => `<div><strong><bdi>${e(item.value)}</bdi></strong><span>${e(item.label)}</span></div>`).join('')}</div></div>`;
 }
+
