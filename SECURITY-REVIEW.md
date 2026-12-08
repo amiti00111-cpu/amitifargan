@@ -1,3 +1,13 @@
+# Security follow-up — 2026-12-08
+
+The active site now serves Assistant Variable from its own Vite assets through the pinned `@fontsource-variable/assistant` package. Google Fonts stylesheet/preconnect references were removed. CSP now allows fonts and styles from `'self'` only. The font's SIL Open Font License is included at `/fonts/assistant-OFL.txt`. Privacy information explicitly describes local fonts and images; policy dates were updated.
+
+Before these changes, a complete tracked-source/image archive and a Git history bundle were created outside the checkout. The bundle was verified, the source archive was extracted into a separate directory, and a clean dependency install and production build from that restore succeeded. These files do not include WhatsApp, the coaching app, Vercel account settings or secrets; the owner should download and store the provided backup independently.
+
+Vercel team membership was readable and returned one confirmed OWNER. Account MFA and GitHub collaborator membership could not be verified through the available endpoints. Firewall configuration remains inaccessible with the current Vercel connection; no claim is made that rate limiting, attack alerts or MFA were enabled by this change. Reconnect Vercel with the necessary permission and verify account security directly.
+
+The review below is historical. In particular, its statement about no remote fonts described the November revision and was no longer true before this December follow-up.
+
 # Site review — 2026-11-01
 
 ## Scope and limits

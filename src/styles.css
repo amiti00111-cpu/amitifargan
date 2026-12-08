@@ -2,7 +2,7 @@
 
 @layer base {
   :root {
-    font-family: 'Assistant', Arial, sans-serif;
+    font-family: 'Assistant Variable', 'Assistant', Arial, sans-serif;
     color: #142b46;
     background: #f8fafc;
     font-synthesis: none;

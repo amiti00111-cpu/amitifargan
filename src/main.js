@@ -1,3 +1,4 @@
+import '@fontsource-variable/assistant';
 import './styles.css';
 import './premium.css';
 import { AppShowcase, initPremiumMotion } from './components/AppShowcase.js';
